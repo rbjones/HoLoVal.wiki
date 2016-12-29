@@ -6,3 +6,4 @@ First, the aims, then the philosophical underpinnings, the principal structural 
 - [Philosophy]
 - [Architecture]
 - [Strategy]
+
